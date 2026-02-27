@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guest book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>The Typewriter guest book</h1>
+            <p class="subtitle">
+                Leave a message for pospority..
+            </p>
+        </div>
+        <div class="guestbook">
+            <div class="input-section">
+                <label for="Message">Your Message</label>
+                <textarea name="message" placeholder="type your message here..." maxlength="200" id=""></textarea>
+
+                <div class="controls">
+                    <input type="text" id="signature" placeholder="Your Name" maxlength="30">
+                    <button>SIGN THE GUESTBOOK</button>
+                </div>
+                <div class="char-counter">
+                    <span class="charCount">0</span>200
+                </div>
+            </div>
+
+        </div>
+        <div class="messages-section">
+            <h2>Previous Messages</h2>
+            <div class="paper-texture"></div>
+            <div class="messages-log" id="messages-log">
+                <div class="message-placeholder">
+                    no messages yet be the first to sign!
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <p>each messageis typed by a ghost in the machine</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
